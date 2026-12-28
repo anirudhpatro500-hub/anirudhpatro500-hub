@@ -1,16 +1,16 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:0f766e,70:2563eb,100:7c3aed&height=280&section=header&text=ANIRUDH%20PATRO&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20%C2%B7%20Healthcare%20Technology%20%C2%B7%20Product%20Builder&descAlignY=56&descSize=18" alt="Anirudh Patro animated header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:0f766e,70:2563eb,100:7c3aed&height=280&section=header&text=ANIRUDH%20PATRO&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Creator%20%C2%B7%20AI%20%C2%B7%20Backend%20%C2%B7%20Small%20Business%20Products&descAlignY=56&descSize=18" alt="Anirudh Patro animated header" />
 
 <a href="https://github.com/anirudhpatro500-hub">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=820&lines=Building+healthcare+technology+for+India;Turning+ideas+into+live+products;AI+%2B+Web+%2B+Real-World+Impact;Code.+Create.+Ship.+Repeat." alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=820&lines=I+build+products+people+actually+use;Frontend+%2B+Backend+%2B+AI+%2B+Security;Small+business.+Big+systems.;Code.+Create.+Ship.+Repeat." alt="Typing animation" />
 </a>
 
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=anirudhpatro500-hub&label=PROFILE%20VIEWS&color=0ea5e9&style=for-the-badge" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/anirudhpatro500-hub?label=Followers&style=for-the-badge&color=7c3aed&logo=github" alt="GitHub followers" />
-<img src="https://img.shields.io/badge/Focus-Healthcare%20%2B%20AI-0f766e?style=for-the-badge&logo=heart&logoColor=white" alt="Healthcare and AI focus" />
+<img src="https://img.shields.io/badge/Focus-Full--Stack%20%2B%20AI-0f766e?style=for-the-badge&logo=heart&logoColor=white" alt="Full-stack product focus" />
 <img src="https://img.shields.io/badge/Building%20from-India-2563eb?style=for-the-badge&logo=google-maps&logoColor=white" alt="Building from India" />
 
 ### 🚀 I build practical digital products that solve real problems.
@@ -24,19 +24,19 @@
 ```yaml
 name: Anirudh Patro
 location: India
-role: AI & Full-Stack Product Builder
+role: Full-Stack Creator & Product Builder
 current_focus:
-  - Healthcare technology
+  - Web applications (frontend + backend)
   - Artificial intelligence
-  - Web applications
-  - Product demos and rapid prototyping
-currently_building: DawaiPaas — medicine discovery for India
+  - Small-business software
+  - Cyber security tools
+currently_building: DawaiPaas + a universe of original products
 mission: Make useful technology simple, fast and accessible
 motto: "Build real. Ship fast. Improve daily."
 ```
 
 - 💊 Building **DawaiPaas** with a four-member team — helping people discover nearby pharmacies and medicines.
-- 🤖 Exploring **AI for healthcare**, including triage assistance and disease-prediction models.
+- 🤖 Building **AI tools** — search engines, forecasting, triage assistance and prediction models.
 - 🌐 Creating live web products, dashboards and investor-ready demos.
 - 🎬 Also building digital media projects through **ClipFun** and **VibeMus**.
 - 🌱 Moving toward a modern stack: **FastAPI, MongoDB, APIs and scalable product architecture**.
@@ -140,6 +140,24 @@ A Python automation experiment for building and processing video workflows.
 |---|---|---|
 | [🛡️ CyberShield Toolkit](https://github.com/anirudhpatro500-hub/cybershield-toolkit) | Password auditor, file-integrity checker, hash identifier & security-headers checker | Python · Security |
 
+### ⚙️ Backend
+
+| Project | What it does | Stack |
+|---|---|---|
+| [⚙️ Anirudh Backend API](https://github.com/anirudhpatro500-hub/anirudh-backend-api) | Live serverless API — forecast, search & password-audit endpoints · [Live playground](https://anirudh-backend-api.vercel.app) | Node.js · Vercel |
+
+### 🏪 Small-Business Collection — Original & Live
+
+| Project | Unique feature | Live |
+|---|---|---|
+| [🏪 ShopSuite ERP](https://github.com/anirudhpatro500-hub/shopsuite-erp) | Udhaar Risk Score khata ledger | [Open](https://shopsuite-erp.vercel.app) |
+| [🍽️ FoodFleet Ordering](https://github.com/anirudhpatro500-hub/foodfleet-ordering) | Leftover Rescue anti-waste discounts | [Open](https://foodfleet-ordering.vercel.app) |
+| [🎓 LearnPath LMS](https://github.com/anirudhpatro500-hub/learnpath-lms) | Teach-Back Feynman score | [Open](https://learnpath-lms-eight.vercel.app) |
+| [🛒 BazaarKart Store](https://github.com/anirudhpatro500-hub/bazaarkart-store) | Mohalla Group Buy price drops | [Open](https://bazaarkart-store.vercel.app) |
+| [📍 TrackMyFleet GPS](https://github.com/anirudhpatro500-hub/trackmyfleet-gps) | Fuel Guard theft alerts | [Open](https://trackmyfleet-gps.vercel.app) |
+| [📷 VisionGuard Camera](https://github.com/anirudhpatro500-hub/visionguard-camera) | Queue Counter, on-device privacy | [Open](https://visionguard-camera.vercel.app) |
+| [🧾 GST Bill Pro](https://github.com/anirudhpatro500-hub/gst-bill-pro) | GSTIN checksum validator + WhatsApp bill | [Open](https://gst-bill-pro.vercel.app) |
+
 ---
 
 ## 📊 GitHub Analytics
@@ -185,7 +203,7 @@ A Python automation experiment for building and processing video workflows.
 
 ```text
 ┌──────────────────────────────────────────────────────────────┐
-│  BUILD useful healthcare technology                          │
+│  BUILD useful products for real people                          │
 │  LEARN modern AI and scalable backend systems                │
 │  SHIP products people can open, use and trust                │
 │  GROW through open-source projects and daily consistency     │
