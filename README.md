@@ -19,7 +19,9 @@
 My contribution graph as a 3D city. Taller blocks are busier days.
 
 <div align="center">
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" />
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph, night rainbow" />
+<img src="./profile-3d-contrib/profile-season-animate.svg" alt="3D contribution graph, animated seasons" />
+<img src="./profile-3d-contrib/profile-gitblock.svg" alt="3D contribution blocks" />
 </div>
 
 ---
