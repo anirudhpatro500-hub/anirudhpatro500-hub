@@ -32,7 +32,7 @@ My contribution graph as a 3D city. Taller blocks are busier days.
 name: Anirudh Patro
 from: India
 profession: GenAI Engineer
-part_time: Writer, author of THE GOD WHO NEVER EXISTED
+part_time: Writer
 rule: original work only, live demo with every project
 ```
 
@@ -74,9 +74,6 @@ One of these lands on GitHub every five days, so this page keeps growing.
 | Work | Status |
 |---|---|
 | **DawaiPaas**, pharmacy and medicine discovery for India, built with a four-member team | Investor demo live at [dawaipaas-demo.vercel.app](https://dawaipaas-demo.vercel.app), [Repo](https://github.com/anirudhpatro500-hub/medimitra) |
-| **THE GOD WHO NEVER EXISTED**, my novel, Acts 1-7, Chapters 1-300 | Illustrated editions complete, comic adaptation in progress |
-| **ClipFun**, English YouTube Shorts, original connected stories | Two Shorts a day at [youtube.com/@getclipfun](https://www.youtube.com/@getclipfun) |
-| **VibeMus**, Hindi music channel, original songs for every mood | Publishing at [youtube.com/@vibemusofficial](https://www.youtube.com/@vibemusofficial) |
 
 Earlier work: [AI Healthcare Triage Assistant](https://github.com/anirudhpatro500-hub/AI-Healthcare-Triage-Assistant) | [Heart Disease Prediction](https://github.com/anirudhpatro500-hub/heart-disease-prediction) | [Video Agent](https://github.com/anirudhpatro500-hub/vedio-agent)
 
